@@ -1,0 +1,22 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/actions/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node
+whatsapp-service/node_modules/
+whatsapp-service/.wwebjs_auth/
+whatsapp-service/.wwebjs_cache/
+
+# Env / secrets
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
